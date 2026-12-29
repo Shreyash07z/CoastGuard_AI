@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🌊 CoastGuard AI
 ### AI-Powered Coastal Pollution Monitoring & Environmental Intelligence
 
@@ -362,6 +361,4 @@ Developed as a collaborative project focused on applying Artificial Intelligence
 
 This project is developed for educational, research, and hackathon purposes.
 =======
-# CoastGuard_AI
-CoastGuard AI helps protect Goa's beaches from pollution. Citizens report waste with a photo and location, reports are grouped into hotspots on an interactive map, and beaches are ranked by cleanup priority with before-and-after tracking. Built with React, Tailwind CSS, FastAPI and Supabase.
->>>>>>> 15aeb8e13ebf782b2034189f966709fa56b35bc5
+
